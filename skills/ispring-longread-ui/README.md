@@ -1,6 +1,6 @@
 # Управление лонгридами iSpring LMS
 
-Версия 1.1.0. Скилл для веб-редактора, MCP и CLI. [Функциональные замены при переносе](references/migration-gaps.md). [Аудит кнопок](references/controls.md) · [Команды MCP и CLI](references/mcp-cli.md).
+Версия 1.2.0. Скилл для веб-редактора, MCP и CLI. [Функциональные замены при переносе](references/migration-gaps.md). [Аудит кнопок](references/controls.md) · [Команды MCP и CLI](references/mcp-cli.md).
 
 Для чтения через API настройте интеграционный ключ и MCP либо CLI по [README репозитория](../../README.md). Проверьте доступ через `check_connection` или `ispring doctor`.
 
