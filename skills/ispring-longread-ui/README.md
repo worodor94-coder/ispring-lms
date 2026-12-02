@@ -1,6 +1,8 @@
 # Управление лонгридами iSpring LMS
 
-Скилл для веб-редактора. [Аудит кнопок](references/controls.md).
+Скилл для веб-редактора, MCP и CLI. [Аудит кнопок](references/controls.md) · [Команды MCP и CLI](references/mcp-cli.md).
+
+Для чтения через API настройте интеграционный ключ и MCP либо CLI по [README репозитория](../../README.md). Проверьте доступ через `check_connection` или `ispring doctor`.
 
 ## Установка в Codex
 
