@@ -1,8 +1,12 @@
 # Управление лонгридами iSpring LMS
 
-Версия 1.6.0. Скилл для веб-редактора, MCP и CLI. [Функциональные замены при переносе](references/migration-gaps.md). [Сборка диалога и правой реплики](references/migration-gaps.md#диалог-с-пошаговым-раскрытием). [Правила сверки переноса](references/migration-qa.md). [Аудит кнопок](references/controls.md). [Команды MCP и CLI](references/mcp-cli.md).
+Версия 1.7.0. Скилл для веб-редактора, MCP и CLI. [Функциональные замены при переносе](references/migration-gaps.md). [Сборка диалога и правой реплики](references/migration-gaps.md#диалог-с-пошаговым-раскрытием). [Правила сверки переноса](references/migration-qa.md). [Аудит кнопок](references/controls.md). [Команды MCP и CLI](references/mcp-cli.md).
 
 Для чтения через API настройте интеграционный ключ и MCP либо CLI по [README репозитория](../../README.md). Проверьте доступ через `check_connection` или `ispring doctor`.
+
+## Аватар ведущей
+
+Для диалогов с единой ведущей сохраните утверждённый квадратный PNG локально. В Codex используйте `$CODEX_HOME/assets/ispring/dialogue-avatar.png` (по умолчанию `~/.codex/assets/ispring/dialogue-avatar.png`). Для Claude укажите путь к тому же файлу в настройках проекта. Портрет в репозиторий не входит. См. [порядок замены и проверки аватаров](references/migration-gaps.md#аватар-ведущей).
 
 ## Установка в Codex
 
